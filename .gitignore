@@ -1,0 +1,23 @@
+# Compiled Java files
+*.class
+out/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Local configuration
+.env
+.env.*
+
+# Original assignment archive
+src/424162_1.zip
+
+# Operating system files
+.DS_Store
+Thumbs.db
